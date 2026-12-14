@@ -5,6 +5,7 @@ namespace TicTacToe
     class Program
     {
         static char[] b = { '1', '2', '3', '4', '5', '6', '7', '8', '9' };
+        // Правила: игроки ходят поочередно, Х и О, смена хода только после успешного хода
         static char p = 'X';
         static void Main()
         {
