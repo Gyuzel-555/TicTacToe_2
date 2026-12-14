@@ -9,6 +9,7 @@ namespace TicTacToe
         static char p = 'X';
         static void Main()
         {
+            // Рестарт: после завершения партия игра начинается заново без перезапуска
             while (true)
             {
                 Console.Clear();
