@@ -13,6 +13,7 @@ namespace TicTacToe
                 Console.Clear();
                 Console.WriteLine($"{b[0]}|{b[1]}|{b[2]}\n-+-+-\n{b[3]}|{b[4]}|{b[5]}\n-+-+-\n{b[6]}|{b[7]}|{b[8]}");
                 Console.Write($"Ход {p}: ");
+                // Проверка корректности ввода: занятые клетки не перезаписываются
                 int m = int.Parse(Console.ReadLine()) - 1;
                 if (b[m] == 'X' || b[m] == 'O') continue;
                 b[m] = p;
