@@ -25,6 +25,7 @@ namespace TicTacToe
                     Console.WriteLine($"{p} победил!");
                     break;
                 }
+                // Ничья: все клетки заполнены, победителя нет
                 if (Array.IndexOf(b, '1') < 0 && Array.IndexOf(b, '2') < 0 && Array.IndexOf(b, '3') < 0 && Array.IndexOf(b, '4') < 0 && Array.IndexOf(b, '5') < 0 && Array.IndexOf(b, '6') < 0 && Array.IndexOf(b, '7') < 0 && Array.IndexOf(b, '8') < 0 && Array.IndexOf(b, '9') < 0)
                 {
                     Console.Clear();
