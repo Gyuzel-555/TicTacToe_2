@@ -14,6 +14,8 @@ namespace TicTacToe
             {
                 Console.Clear();
                 Console.WriteLine($"{b[0]}|{b[1]}|{b[2]}\n-+-+-\n{b[3]}|{b[4]}|{b[5]}\n-+-+-\n{b[6]}|{b[7]}|{b[8]}");
+                // Предложили пользователю выбирать число от 1 до 9 
+                Console.Write("Выберите число от 1 до 9");
                 Console.Write($"Ход {p}: ");
                 // Проверка корректности ввода: занятые клетки не перезаписываются
                 int m = int.Parse(Console.ReadLine()) - 1;
